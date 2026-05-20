@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Estudo de Git & GitHub</title>
+    <link rel="stylesheet" href="/styles/global.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Diário de Estudo: Git & GitHub</h1>
+      <p>Baseado no Tutorial da Prof. Sediane Hernandes</p>
+    </header>
+
+    <main>
+      <section id="conceitos">
+        <h2>Principais Termos</h2>
+        <ul>
+          <li>
+            <strong>Repositório:</strong> Diretório onde os arquivos do projeto
+            ficam armazenados (local ou remoto)[cite: 16].
+          </li>
+          <li>
+            <strong>Commit:</strong> Ponto no histórico que indica um conjunto
+            de modificações[cite: 16].
+          </li>
+          <li>
+            <strong>Diretório de Trabalho:</strong> Onde os arquivos ficam
+            disponíveis para edição[cite: 16].
+          </li>
+        </ul>
+      </section>
+
+      <section id="configuracao">
+        <h2>Configurações Iniciais</h2>
+        <p>Comandos executados para configurar o ambiente[cite: 7, 8]:</p>
+        <code>
+          $ git config --global user.name "Seu Nome"<br />
+          $ git config --global user.email seu@email.com<br />
+          $ git config --global init.defaultBranch main
+        </code>
+      </section>
+
+      <section id="estagios">
+        <h2>Os 3 Estágios do Git</h2>
+        <div class="estagios-container">
+          <div class="card">
+            <h3>1. Modified</h3>
+            <p>
+              Arquivo modificado, mas ainda não adicionado ao repositório[cite:
+              24].
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Staged</h3>
+            <p>
+              Arquivos marcados para o próximo commit (após
+              <code>git add</code>)[cite: 25].
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. Committed</h3>
+            <p>Dados armazenados com segurança no banco local[cite: 26].</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="comandos">
+        <h2>Comandos Essenciais</h2>
+        <table>
+          <tr>
+            <th>Comando</th>
+            <th>Descrição</th>
+          </tr>
+          <tr>
+            <td><code>git init</code></td>
+            <td>Cria um novo repositório local[cite: 20].</td>
+          </tr>
+          <tr>
+            <td><code>git status</code></td>
+            <td>Mostra o estado da área de trabalho e mudanças[cite: 29].</td>
+          </tr>
+          <tr>
+            <td><code>git add</code></td>
+            <td>Adiciona arquivos à área de staging[cite: 27].</td>
+          </tr>
+          <tr>
+            <td><code>git commit -m 'msg'</code></td>
+            <td>Grava a versão no repositório local[cite: 28].</td>
+          </tr>
+          <tr>
+            <td><code>git log</code></td>
+            <td>Exibe o histórico de atualizações[cite: 30, 32].</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>Estudo realizado em: <span id="data"></span></p>
+    </footer>
+
+    <script>
+      document.getElementById("data").textContent =
+        new Date().toLocaleDateString();
+    </script>
+  </body>
+</html>
